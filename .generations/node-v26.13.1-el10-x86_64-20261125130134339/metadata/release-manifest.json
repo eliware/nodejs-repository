@@ -1,0 +1,112 @@
+{
+  "metadata_version": "0.1.0",
+  "schema": 1,
+  "generation_id": "node-v26.13.1-el10-x86_64-20261125130134339",
+  "generated": "2026-11-25T13:01:34.339Z",
+  "signed": true,
+  "publication_ready": true,
+  "catalog_sha256": "3066a5b2a8d609a67ad5e57643ae19238ca607db8d8be9988cc66c80dbb7d5a9",
+  "repository_metadata_sha256": "8ea9bc6499dcd6cff539d5f1110d9a7ddbb124b5671e6b47baf91d59a9a1e0b1",
+  "files": [
+    {
+      "path": "el10/x86_64/stable/eliware-node26-26.13.1-1.npm12.2.3.el10.x86_64.rpm",
+      "sha256": "c86b0102a4af59057b293e6a5a49244a2263403e9dfff8e18d8f30ff910995b6",
+      "size": 39122000
+    },
+    {
+      "path": "el10/x86_64/stable/repodata/29c271af0fc64089c604e0a2f9ecdba9dc0a91f2ce7c04d0744ae1eee601f282-filelists.xml.zst",
+      "sha256": "29c271af0fc64089c604e0a2f9ecdba9dc0a91f2ce7c04d0744ae1eee601f282",
+      "size": 28639
+    },
+    {
+      "path": "el10/x86_64/stable/repodata/58fea2cc2328d84a197a2cb418f0f4d17926d13b6ff053c031a75df8be32f5c3-other.xml.zst",
+      "sha256": "58fea2cc2328d84a197a2cb418f0f4d17926d13b6ff053c031a75df8be32f5c3",
+      "size": 350
+    },
+    {
+      "path": "el10/x86_64/stable/repodata/fb6ae1c7cfc159d98a7380a20cb336f65e54aa226ef4108792b19b1107cadd45-primary.xml.zst",
+      "sha256": "fb6ae1c7cfc159d98a7380a20cb336f65e54aa226ef4108792b19b1107cadd45",
+      "size": 1597
+    },
+    {
+      "path": "el10/x86_64/stable/repodata/repomd.xml",
+      "sha256": "8ea9bc6499dcd6cff539d5f1110d9a7ddbb124b5671e6b47baf91d59a9a1e0b1",
+      "size": 1556
+    },
+    {
+      "path": "el10/x86_64/stable/repodata/repomd.xml.asc",
+      "sha256": "42c5657ef0156372009a44e6f63e62f0f82d34f7e696db103aad4cd37fe776a2",
+      "size": 228
+    },
+    {
+      "path": "el10/x86_64/stable/SHA256SUMS",
+      "sha256": "ad1f626e8a867451e707b6bf48fb27819a705cecd11d8b4b01341b3785726a09",
+      "size": 117
+    },
+    {
+      "path": "generation.json",
+      "sha256": "3bd31d18c612681a89a280f1c93ad618bb3a03148ba856bfa6f80188832b2a61",
+      "size": 155
+    },
+    {
+      "path": "keys/RPM-GPG-KEY-ELIWARE-NODEJS",
+      "sha256": "760ea1153f819767f1dbcc80f81bfa8053d4c7811e7e6c69fc15ec33825ead44",
+      "size": 843
+    },
+    {
+      "path": "metadata/active-generation.json",
+      "sha256": "3bd31d18c612681a89a280f1c93ad618bb3a03148ba856bfa6f80188832b2a61",
+      "size": 155
+    },
+    {
+      "path": "metadata/catalog.json",
+      "sha256": "3066a5b2a8d609a67ad5e57643ae19238ca607db8d8be9988cc66c80dbb7d5a9",
+      "size": 6357
+    },
+    {
+      "path": "metadata/logs/20261125130004094-52e390da/001-build-image.log",
+      "sha256": "ec809f221833de179cf16e9805330f6d9dd9f2404b143719b34def1d13e0c480",
+      "size": 7560
+    },
+    {
+      "path": "metadata/provenance/images/nodejs26-26.13.1.json",
+      "sha256": "bbf8871cb0db9700bf44efd55a8ccbf8be4a8717dcc546613a16f444ed0a8aaf",
+      "size": 1221
+    },
+    {
+      "path": "metadata/provenance/images/nodejs26-26.13.1.json.asc",
+      "sha256": "753c9ae967bb2346d5f18b7ff34a72968eae0656d9379b9fac5baabd1b999d3c",
+      "size": 228
+    },
+    {
+      "path": "metadata/provenance/package.json",
+      "sha256": "26691b97a0783968143e708d39249bd0e1f44014a07bb1e16d4445df828be7bd",
+      "size": 1291
+    },
+    {
+      "path": "metadata/provenance/package.json.asc",
+      "sha256": "38d1208559bf03072f471dd4fc0f280b80ac9616b52d050e4c52e89870e1ca34",
+      "size": 228
+    },
+    {
+      "path": "metadata/releases/nodejs26.json",
+      "sha256": "06888f3e5ccec4b01978efae05104b4b946d1fa5dab2061612523546da629a53",
+      "size": 2219
+    },
+    {
+      "path": "metadata/validation/image.json",
+      "sha256": "4f69b75514fb6bcafdd85089ee02d4def00ea5689ccbc8d69c13c451e1bec7d9",
+      "size": 560
+    },
+    {
+      "path": "metadata/validation/package.json",
+      "sha256": "99816d8522163640700579d5a203f25d48dc8e8c46ea608bec1eae53873a8228",
+      "size": 348
+    },
+    {
+      "path": "nodejs26.repo",
+      "sha256": "4a98ab7be9f44d9f69c520f02ccd08cf56eb5854a4515fc1b77f640a146dc945",
+      "size": 214
+    }
+  ]
+}

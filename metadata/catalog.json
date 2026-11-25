@@ -1,8 +1,8 @@
 {
   "metadata_version": "0.1.0",
   "schema": 1,
-  "generated": "2026-11-19T16:19:44.885Z",
-  "active_generation": "node-v26.13.1-el10-x86_64-20261119161944885",
+  "generated": "2026-11-25T13:01:34.339Z",
+  "active_generation": "node-v26.13.1-el10-x86_64-20261125130134339",
   "product": "nodejs",
   "node_major": 26,
   "target": {
@@ -57,17 +57,18 @@
         "record_path": "metadata/validation/package.json"
       },
       "provenance_path": "metadata/provenance/package.json",
-      "generation_id": "node-v26.13.1-el10-x86_64-20261119161944885",
-      "generated": "2026-11-19T16:19:44.885Z",
+      "generation_id": "node-v26.13.1-el10-x86_64-20261125130134339",
+      "generated": "2026-11-25T13:01:34.339Z",
       "image": {
         "repository": "ghcr.io/eliware/centos10-node26",
         "tag": "26.13.1",
-        "digest": "sha256:ea899b6de30c18c807839600a0cb33fe2a4f8be3525ccb0cffc7ad16c943fec1",
+        "digest": "sha256:0554413b52442c5535548b8f9009e25cd5139153cd86b4872e72a0e4cf25ac22",
         "base_image": "quay.io/centos/centos:stream10",
-        "base_image_digest": "quay.io/centos/centos@sha256:a266f7ae08c4b3f5d0eaaa8a500201d40d260ecdfa81e49991fe8d27699d69e9",
+        "base_image_digest": "quay.io/centos/centos@sha256:b042adb7687b322f80765277b552dcdd9c5f98bd3ca64e2f46175d2ae55fc82b",
         "rpm_sha256": "c86b0102a4af59057b293e6a5a49244a2263403e9dfff8e18d8f30ff910995b6",
         "validation": "passed",
-        "provenance_path": "metadata/provenance/images/nodejs26-26.13.1.json"
+        "provenance_path": "metadata/provenance/images/nodejs26-26.13.1.json",
+        "logs_path": "metadata/logs/20261125130004094-52e390da/"
       }
     },
     "items": [
@@ -114,17 +115,18 @@
           "record_path": "metadata/validation/package.json"
         },
         "provenance_path": "metadata/provenance/package.json",
-        "generation_id": "node-v26.13.1-el10-x86_64-20261119161944885",
-        "generated": "2026-11-19T16:19:44.885Z",
+        "generation_id": "node-v26.13.1-el10-x86_64-20261125130134339",
+        "generated": "2026-11-25T13:01:34.339Z",
         "image": {
           "repository": "ghcr.io/eliware/centos10-node26",
           "tag": "26.13.1",
-          "digest": "sha256:ea899b6de30c18c807839600a0cb33fe2a4f8be3525ccb0cffc7ad16c943fec1",
+          "digest": "sha256:0554413b52442c5535548b8f9009e25cd5139153cd86b4872e72a0e4cf25ac22",
           "base_image": "quay.io/centos/centos:stream10",
-          "base_image_digest": "quay.io/centos/centos@sha256:a266f7ae08c4b3f5d0eaaa8a500201d40d260ecdfa81e49991fe8d27699d69e9",
+          "base_image_digest": "quay.io/centos/centos@sha256:b042adb7687b322f80765277b552dcdd9c5f98bd3ca64e2f46175d2ae55fc82b",
           "rpm_sha256": "c86b0102a4af59057b293e6a5a49244a2263403e9dfff8e18d8f30ff910995b6",
           "validation": "passed",
-          "provenance_path": "metadata/provenance/images/nodejs26-26.13.1.json"
+          "provenance_path": "metadata/provenance/images/nodejs26-26.13.1.json",
+          "logs_path": "metadata/logs/20261125130004094-52e390da/"
         }
       }
     ]
@@ -139,15 +141,16 @@
     {
       "repository": "ghcr.io/eliware/centos10-node26",
       "tag": "26.13.1",
-      "digest": "sha256:ea899b6de30c18c807839600a0cb33fe2a4f8be3525ccb0cffc7ad16c943fec1",
+      "digest": "sha256:0554413b52442c5535548b8f9009e25cd5139153cd86b4872e72a0e4cf25ac22",
       "base_image": "quay.io/centos/centos:stream10",
-      "base_image_digest": "quay.io/centos/centos@sha256:a266f7ae08c4b3f5d0eaaa8a500201d40d260ecdfa81e49991fe8d27699d69e9",
+      "base_image_digest": "quay.io/centos/centos@sha256:b042adb7687b322f80765277b552dcdd9c5f98bd3ca64e2f46175d2ae55fc82b",
       "rpm_sha256": "c86b0102a4af59057b293e6a5a49244a2263403e9dfff8e18d8f30ff910995b6",
       "validation": "passed",
       "provenance_path": "metadata/provenance/images/nodejs26-26.13.1.json",
+      "logs_path": "metadata/logs/20261125130004094-52e390da/",
       "node_version": "26.13.1",
-      "local_image_id": "sha256:ea899b6de30c18c807839600a0cb33fe2a4f8be3525ccb0cffc7ad16c943fec1",
-      "generated": "2026-11-19T16:19:44.885Z"
+      "local_image_id": "sha256:0554413b52442c5535548b8f9009e25cd5139153cd86b4872e72a0e4cf25ac22",
+      "generated": "2026-11-25T13:01:34.339Z"
     }
   ]
 }

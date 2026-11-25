@@ -1,7 +1,7 @@
 {
   "metadata_version": "0.1.0",
   "schema": 1,
-  "generated": "2026-11-19T16:19:44.885Z",
+  "generated": "2026-11-25T13:01:34.339Z",
   "directories": {
     "/": {
       "path": "/",
@@ -10,36 +10,36 @@
           "name": "el10",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-19T16:19:44.903Z",
+          "modified": "2026-11-25T13:01:34.361Z",
           "href": "/el10/"
         },
         {
           "name": "generation.json",
           "type": "file",
           "size": 155,
-          "modified": "2026-11-19T16:19:46.477Z",
+          "modified": "2026-11-25T13:01:36.061Z",
           "href": "/generation.json",
-          "sha256": "2b480b2a2c388e2b161c4e4e9cb3fb01ebf599ef8569a2e93c4513c26705b930"
+          "sha256": "3bd31d18c612681a89a280f1c93ad618bb3a03148ba856bfa6f80188832b2a61"
         },
         {
           "name": "keys",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-19T16:19:46.373Z",
+          "modified": "2026-11-25T13:01:35.923Z",
           "href": "/keys/"
         },
         {
           "name": "metadata",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-19T16:19:46.333Z",
+          "modified": "2026-11-25T13:01:35.945Z",
           "href": "/metadata/"
         },
         {
           "name": "nodejs26.repo",
           "type": "file",
           "size": 214,
-          "modified": "2026-11-19T16:19:46.181Z",
+          "modified": "2026-11-25T13:01:35.675Z",
           "href": "/nodejs26.repo",
           "sha256": "4a98ab7be9f44d9f69c520f02ccd08cf56eb5854a4515fc1b77f640a146dc945"
         }
@@ -53,7 +53,7 @@
           "name": "x86_64",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-19T16:19:44.909Z",
+          "modified": "2026-11-25T13:01:34.364Z",
           "href": "/el10/x86_64/"
         }
       ],
@@ -66,7 +66,7 @@
           "name": "stable",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-19T16:19:46.082Z",
+          "modified": "2026-11-25T13:01:35.583Z",
           "href": "/el10/x86_64/stable/"
         }
       ],
@@ -79,7 +79,7 @@
           "name": "eliware-node26-26.13.1-1.npm12.2.3.el10.x86_64.rpm",
           "type": "file",
           "size": 39122000,
-          "modified": "2026-11-19T16:19:46.041Z",
+          "modified": "2026-11-25T13:01:35.553Z",
           "href": "/el10/x86_64/stable/eliware-node26-26.13.1-1.npm12.2.3.el10.x86_64.rpm",
           "sha256": "c86b0102a4af59057b293e6a5a49244a2263403e9dfff8e18d8f30ff910995b6"
         },
@@ -87,14 +87,14 @@
           "name": "repodata",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-19T16:19:46.149Z",
+          "modified": "2026-11-25T13:01:35.645Z",
           "href": "/el10/x86_64/stable/repodata/"
         },
         {
           "name": "SHA256SUMS",
           "type": "file",
           "size": 117,
-          "modified": "2026-11-19T16:19:46.076Z",
+          "modified": "2026-11-25T13:01:35.576Z",
           "href": "/el10/x86_64/stable/SHA256SUMS",
           "sha256": "ad1f626e8a867451e707b6bf48fb27819a705cecd11d8b4b01341b3785726a09"
         }
@@ -108,7 +108,7 @@
           "name": "29c271af0fc64089c604e0a2f9ecdba9dc0a91f2ce7c04d0744ae1eee601f282-filelists.xml.zst",
           "type": "file",
           "size": 28639,
-          "modified": "2026-11-19T16:19:46.112Z",
+          "modified": "2026-11-25T13:01:35.609Z",
           "href": "/el10/x86_64/stable/repodata/29c271af0fc64089c604e0a2f9ecdba9dc0a91f2ce7c04d0744ae1eee601f282-filelists.xml.zst",
           "sha256": "29c271af0fc64089c604e0a2f9ecdba9dc0a91f2ce7c04d0744ae1eee601f282"
         },
@@ -116,7 +116,7 @@
           "name": "58fea2cc2328d84a197a2cb418f0f4d17926d13b6ff053c031a75df8be32f5c3-other.xml.zst",
           "type": "file",
           "size": 350,
-          "modified": "2026-11-19T16:19:46.127Z",
+          "modified": "2026-11-25T13:01:35.622Z",
           "href": "/el10/x86_64/stable/repodata/58fea2cc2328d84a197a2cb418f0f4d17926d13b6ff053c031a75df8be32f5c3-other.xml.zst",
           "sha256": "58fea2cc2328d84a197a2cb418f0f4d17926d13b6ff053c031a75df8be32f5c3"
         },
@@ -124,7 +124,7 @@
           "name": "fb6ae1c7cfc159d98a7380a20cb336f65e54aa226ef4108792b19b1107cadd45-primary.xml.zst",
           "type": "file",
           "size": 1597,
-          "modified": "2026-11-19T16:19:46.097Z",
+          "modified": "2026-11-25T13:01:35.597Z",
           "href": "/el10/x86_64/stable/repodata/fb6ae1c7cfc159d98a7380a20cb336f65e54aa226ef4108792b19b1107cadd45-primary.xml.zst",
           "sha256": "fb6ae1c7cfc159d98a7380a20cb336f65e54aa226ef4108792b19b1107cadd45"
         },
@@ -132,7 +132,7 @@
           "name": "repomd.xml",
           "type": "file",
           "size": 1556,
-          "modified": "2026-11-19T16:19:46.141Z",
+          "modified": "2026-11-25T13:01:35.639Z",
           "href": "/el10/x86_64/stable/repodata/repomd.xml",
           "sha256": "8ea9bc6499dcd6cff539d5f1110d9a7ddbb124b5671e6b47baf91d59a9a1e0b1"
         },
@@ -140,7 +140,7 @@
           "name": "repomd.xml.asc",
           "type": "file",
           "size": 228,
-          "modified": "2026-11-19T16:19:46.156Z",
+          "modified": "2026-11-25T13:01:35.652Z",
           "href": "/el10/x86_64/stable/repodata/repomd.xml.asc",
           "sha256": "42c5657ef0156372009a44e6f63e62f0f82d34f7e696db103aad4cd37fe776a2"
         }
@@ -154,7 +154,7 @@
           "name": "RPM-GPG-KEY-ELIWARE-NODEJS",
           "type": "file",
           "size": 843,
-          "modified": "2026-11-19T16:19:46.380Z",
+          "modified": "2026-11-25T13:01:35.930Z",
           "href": "/keys/RPM-GPG-KEY-ELIWARE-NODEJS",
           "sha256": "760ea1153f819767f1dbcc80f81bfa8053d4c7811e7e6c69fc15ec33825ead44"
         }
@@ -168,57 +168,91 @@
           "name": "active-generation.json",
           "type": "file",
           "size": 155,
-          "modified": "2026-11-19T16:19:46.469Z",
+          "modified": "2026-11-25T13:01:36.054Z",
           "href": "/metadata/active-generation.json",
-          "sha256": "2b480b2a2c388e2b161c4e4e9cb3fb01ebf599ef8569a2e93c4513c26705b930"
+          "sha256": "3bd31d18c612681a89a280f1c93ad618bb3a03148ba856bfa6f80188832b2a61"
         },
         {
           "name": "catalog.json",
           "type": "file",
-          "size": 6159,
-          "modified": "2026-11-19T16:19:46.394Z",
+          "size": 6357,
+          "modified": "2026-11-25T13:01:35.968Z",
           "href": "/metadata/catalog.json",
-          "sha256": "ff8d6ebea63035a3e3bab15a48dc17f6d7b041431555f63f01ef8b8e874ee420"
+          "sha256": "3066a5b2a8d609a67ad5e57643ae19238ca607db8d8be9988cc66c80dbb7d5a9"
+        },
+        {
+          "name": "logs",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-11-25T13:01:35.948Z",
+          "href": "/metadata/logs/"
         },
         {
           "name": "provenance",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-19T16:19:46.440Z",
+          "modified": "2026-11-25T13:01:36.013Z",
           "href": "/metadata/provenance/"
         },
         {
           "name": "release-manifest.json",
           "type": "file",
-          "size": 3824,
-          "modified": "2026-11-19T16:19:46.752Z",
+          "size": 4018,
+          "modified": "2026-11-25T13:01:36.300Z",
           "href": "/metadata/release-manifest.json",
-          "sha256": "4031edc0305082c6fed2a484716e1cea240c1c20c20da2b39f148f5673d26af6"
+          "sha256": "59519aecc8f43ce7c40f51af476d4c402c53e2ebb5dbef8aaaead86ad117bd50"
         },
         {
           "name": "release-manifest.json.asc",
           "type": "file",
           "size": 228,
-          "modified": "2026-11-19T16:19:46.768Z",
+          "modified": "2026-11-25T13:01:36.313Z",
           "href": "/metadata/release-manifest.json.asc",
-          "sha256": "3d77d6139626d85353de6680680622e3cd184a9dff04490d779d1c213a097dda"
+          "sha256": "606742205258b6aa609a23c26aebe1f991c4180e44caf79048be82e382a53124"
         },
         {
           "name": "releases",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-19T16:19:46.257Z",
+          "modified": "2026-11-25T13:01:35.803Z",
           "href": "/metadata/releases/"
         },
         {
           "name": "validation",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-19T16:19:46.435Z",
+          "modified": "2026-11-25T13:01:35.705Z",
           "href": "/metadata/validation/"
         }
       ],
-      "total": 7
+      "total": 8
+    },
+    "/metadata/logs/": {
+      "path": "/metadata/logs/",
+      "entries": [
+        {
+          "name": "20261125130004094-52e390da",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-11-25T13:01:35.951Z",
+          "href": "/metadata/logs/20261125130004094-52e390da/"
+        }
+      ],
+      "total": 1
+    },
+    "/metadata/logs/20261125130004094-52e390da/": {
+      "path": "/metadata/logs/20261125130004094-52e390da/",
+      "entries": [
+        {
+          "name": "001-build-image.log",
+          "type": "file",
+          "size": 7560,
+          "modified": "2026-11-25T13:01:35.958Z",
+          "href": "/metadata/logs/20261125130004094-52e390da/001-build-image.log",
+          "sha256": "ec809f221833de179cf16e9805330f6d9dd9f2404b143719b34def1d13e0c480"
+        }
+      ],
+      "total": 1
     },
     "/metadata/provenance/": {
       "path": "/metadata/provenance/",
@@ -227,24 +261,24 @@
           "name": "images",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-19T16:19:46.454Z",
+          "modified": "2026-11-25T13:01:35.778Z",
           "href": "/metadata/provenance/images/"
         },
         {
           "name": "package.json",
           "type": "file",
           "size": 1291,
-          "modified": "2026-11-19T16:19:46.408Z",
+          "modified": "2026-11-25T13:01:35.980Z",
           "href": "/metadata/provenance/package.json",
-          "sha256": "70f0f46a50dd60395732a36ac8b72acc71004a7689f06f20666cdb47c6a65130"
+          "sha256": "26691b97a0783968143e708d39249bd0e1f44014a07bb1e16d4445df828be7bd"
         },
         {
           "name": "package.json.asc",
           "type": "file",
           "size": 228,
-          "modified": "2026-11-19T16:19:46.430Z",
+          "modified": "2026-11-25T13:01:36.018Z",
           "href": "/metadata/provenance/package.json.asc",
-          "sha256": "3214fec205945c594b0f765587aa2fcbdb7dac7099c56680f12e5350967dbb23"
+          "sha256": "38d1208559bf03072f471dd4fc0f280b80ac9616b52d050e4c52e89870e1ca34"
         }
       ],
       "total": 3
@@ -255,18 +289,18 @@
         {
           "name": "nodejs26-26.13.1.json",
           "type": "file",
-          "size": 1159,
-          "modified": "2026-11-19T16:19:46.445Z",
+          "size": 1221,
+          "modified": "2026-11-25T13:01:36.035Z",
           "href": "/metadata/provenance/images/nodejs26-26.13.1.json",
-          "sha256": "028fdd5bd9fb26f0fac4812e024cf38bac53e21aff5b8b70984d8d4f44da1290"
+          "sha256": "bbf8871cb0db9700bf44efd55a8ccbf8be4a8717dcc546613a16f444ed0a8aaf"
         },
         {
           "name": "nodejs26-26.13.1.json.asc",
           "type": "file",
           "size": 228,
-          "modified": "2026-11-19T16:19:46.459Z",
+          "modified": "2026-11-25T13:01:36.048Z",
           "href": "/metadata/provenance/images/nodejs26-26.13.1.json.asc",
-          "sha256": "f74cbbdbe5ab5af757f6f526f76b1c6ed6bed4d826db6279a9b0380818b8f930"
+          "sha256": "753c9ae967bb2346d5f18b7ff34a72968eae0656d9379b9fac5baabd1b999d3c"
         }
       ],
       "total": 2
@@ -277,10 +311,10 @@
         {
           "name": "nodejs26.json",
           "type": "file",
-          "size": 2157,
-          "modified": "2026-11-19T16:19:46.401Z",
+          "size": 2219,
+          "modified": "2026-11-25T13:01:35.974Z",
           "href": "/metadata/releases/nodejs26.json",
-          "sha256": "a523579dbc727b6a683aa2b60fd3bd7eac8e2b7ce9973cdc15a597dbb18e057b"
+          "sha256": "06888f3e5ccec4b01978efae05104b4b946d1fa5dab2061612523546da629a53"
         }
       ],
       "total": 1
@@ -292,15 +326,15 @@
           "name": "image.json",
           "type": "file",
           "size": 560,
-          "modified": "2026-11-19T16:19:46.437Z",
+          "modified": "2026-11-25T13:01:36.026Z",
           "href": "/metadata/validation/image.json",
-          "sha256": "c8e31fcf8fc28529bdf7317223ef7fb3759151666616f6907f1eda10000ed964"
+          "sha256": "4f69b75514fb6bcafdd85089ee02d4def00ea5689ccbc8d69c13c451e1bec7d9"
         },
         {
           "name": "package.json",
           "type": "file",
           "size": 348,
-          "modified": "2026-11-19T16:19:46.205Z",
+          "modified": "2026-11-25T13:01:35.697Z",
           "href": "/metadata/validation/package.json",
           "sha256": "99816d8522163640700579d5a203f25d48dc8e8c46ea608bec1eae53873a8228"
         }
