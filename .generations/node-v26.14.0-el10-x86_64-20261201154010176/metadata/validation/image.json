@@ -1,0 +1,15 @@
+{
+  "metadata_version": "0.1.0",
+  "schema": 1,
+  "node_version": "26.14.0",
+  "target": "centos-stream-10-x86_64",
+  "image": "ghcr.io/eliware/centos10-node26",
+  "tag": "26.14.0",
+  "digest": "sha256:5138f54a52ce41ab9309f9edf019f2b6833017ce303fc8cab421a5901b7589af",
+  "base_image": "quay.io/centos/centos:stream10",
+  "base_image_digest": "quay.io/centos/centos@sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
+  "smoke_test": "passed",
+  "registry_push": "passed",
+  "status": "passed",
+  "generated": "2026-12-01T15:40:10.176Z"
+}

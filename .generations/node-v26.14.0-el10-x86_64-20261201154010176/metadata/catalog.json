@@ -1,0 +1,155 @@
+{
+  "metadata_version": "0.1.0",
+  "schema": 1,
+  "generated": "2026-12-01T15:40:10.176Z",
+  "active_generation": "node-v26.14.0-el10-x86_64-20261201154010176",
+  "product": "nodejs",
+  "node_major": 26,
+  "target": {
+    "distribution": "centos-stream",
+    "version": "10",
+    "repository": "epel",
+    "architecture": "x86_64",
+    "format": "rpm"
+  },
+  "stable": {
+    "available": true,
+    "latest": {
+      "metadata_version": "0.1.0",
+      "schema": 1,
+      "release_id": "node-v26.14.0-el10-x86_64",
+      "channel": "stable",
+      "node_version": "26.14.0",
+      "target": {
+        "distribution": "centos-stream",
+        "version": "10",
+        "repository": "epel",
+        "architecture": "x86_64",
+        "format": "rpm"
+      },
+      "source": {
+        "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.xz",
+        "file": "node-v26.14.0-linux-x64.tar.xz",
+        "sha256": "9d71dc178e15eb59247e7acfc863b1ad501d0c8feffbec81ff775d43cfb0e8f1",
+        "signature_url": "https://nodejs.org/dist/v26.14.0/SHASUMS256.txt.sig",
+        "signing_key_fingerprint": "5BE8A3F6C8A5C01D106C0AD820B1A390B168D356",
+        "verified_at": "2026-12-01T15:38:39.631Z"
+      },
+      "npm": {
+        "version": "12.2.3",
+        "file": "npm-12.2.3.tgz",
+        "url": "https://registry.npmjs.org/npm/-/npm-12.2.3.tgz",
+        "integrity": "sha512-ovmNRRe76Jvcp1E6iOePQ6H9Zr4XMOrqgfaeGNhtRvP3XSl2Lo/a9C1N5/jRlLLrsqCem/omgGdZHpZ5a6yn1Q=="
+      },
+      "package": {
+        "name": "eliware-node26",
+        "epoch": null,
+        "version": "26.14.0",
+        "release": "1.npm12.2.3.el10",
+        "architecture": "x86_64",
+        "npm_version": "12.2.3",
+        "path": "el10/x86_64/stable/eliware-node26-26.14.0-1.npm12.2.3.el10.x86_64.rpm",
+        "sha256": "ebf1e3993c631a5853965f0e80177b4ec48dd01a8e7b2e93847545ad1eaf741b",
+        "size": 39835710
+      },
+      "validation": {
+        "status": "passed",
+        "record_path": "metadata/validation/package.json"
+      },
+      "provenance_path": "metadata/provenance/package.json",
+      "logs_path": "metadata/logs/20261201153837291-7a156f79/",
+      "generation_id": "node-v26.14.0-el10-x86_64-20261201154010176",
+      "generated": "2026-12-01T15:40:10.176Z",
+      "image": {
+        "repository": "ghcr.io/eliware/centos10-node26",
+        "tag": "26.14.0",
+        "digest": "sha256:5138f54a52ce41ab9309f9edf019f2b6833017ce303fc8cab421a5901b7589af",
+        "base_image": "quay.io/centos/centos:stream10",
+        "base_image_digest": "quay.io/centos/centos@sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
+        "rpm_sha256": "ebf1e3993c631a5853965f0e80177b4ec48dd01a8e7b2e93847545ad1eaf741b",
+        "validation": "passed",
+        "provenance_path": "metadata/provenance/images/nodejs26-26.14.0.json",
+        "logs_path": "metadata/logs/20261201153837291-7a156f79/"
+      }
+    },
+    "items": [
+      {
+        "metadata_version": "0.1.0",
+        "schema": 1,
+        "release_id": "node-v26.14.0-el10-x86_64",
+        "channel": "stable",
+        "node_version": "26.14.0",
+        "target": {
+          "distribution": "centos-stream",
+          "version": "10",
+          "repository": "epel",
+          "architecture": "x86_64",
+          "format": "rpm"
+        },
+        "source": {
+          "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.xz",
+          "file": "node-v26.14.0-linux-x64.tar.xz",
+          "sha256": "9d71dc178e15eb59247e7acfc863b1ad501d0c8feffbec81ff775d43cfb0e8f1",
+          "signature_url": "https://nodejs.org/dist/v26.14.0/SHASUMS256.txt.sig",
+          "signing_key_fingerprint": "5BE8A3F6C8A5C01D106C0AD820B1A390B168D356",
+          "verified_at": "2026-12-01T15:38:39.631Z"
+        },
+        "npm": {
+          "version": "12.2.3",
+          "file": "npm-12.2.3.tgz",
+          "url": "https://registry.npmjs.org/npm/-/npm-12.2.3.tgz",
+          "integrity": "sha512-ovmNRRe76Jvcp1E6iOePQ6H9Zr4XMOrqgfaeGNhtRvP3XSl2Lo/a9C1N5/jRlLLrsqCem/omgGdZHpZ5a6yn1Q=="
+        },
+        "package": {
+          "name": "eliware-node26",
+          "epoch": null,
+          "version": "26.14.0",
+          "release": "1.npm12.2.3.el10",
+          "architecture": "x86_64",
+          "npm_version": "12.2.3",
+          "path": "el10/x86_64/stable/eliware-node26-26.14.0-1.npm12.2.3.el10.x86_64.rpm",
+          "sha256": "ebf1e3993c631a5853965f0e80177b4ec48dd01a8e7b2e93847545ad1eaf741b",
+          "size": 39835710
+        },
+        "validation": {
+          "status": "passed",
+          "record_path": "metadata/validation/package.json"
+        },
+        "provenance_path": "metadata/provenance/package.json",
+        "logs_path": "metadata/logs/20261201153837291-7a156f79/",
+        "generation_id": "node-v26.14.0-el10-x86_64-20261201154010176",
+        "generated": "2026-12-01T15:40:10.176Z",
+        "image": {
+          "repository": "ghcr.io/eliware/centos10-node26",
+          "tag": "26.14.0",
+          "digest": "sha256:5138f54a52ce41ab9309f9edf019f2b6833017ce303fc8cab421a5901b7589af",
+          "base_image": "quay.io/centos/centos:stream10",
+          "base_image_digest": "quay.io/centos/centos@sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
+          "rpm_sha256": "ebf1e3993c631a5853965f0e80177b4ec48dd01a8e7b2e93847545ad1eaf741b",
+          "validation": "passed",
+          "provenance_path": "metadata/provenance/images/nodejs26-26.14.0.json",
+          "logs_path": "metadata/logs/20261201153837291-7a156f79/"
+        }
+      }
+    ]
+  },
+  "preview": {
+    "available": false
+  },
+  "images": [
+    {
+      "repository": "ghcr.io/eliware/centos10-node26",
+      "tag": "26.14.0",
+      "digest": "sha256:5138f54a52ce41ab9309f9edf019f2b6833017ce303fc8cab421a5901b7589af",
+      "base_image": "quay.io/centos/centos:stream10",
+      "base_image_digest": "quay.io/centos/centos@sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
+      "rpm_sha256": "ebf1e3993c631a5853965f0e80177b4ec48dd01a8e7b2e93847545ad1eaf741b",
+      "validation": "passed",
+      "provenance_path": "metadata/provenance/images/nodejs26-26.14.0.json",
+      "logs_path": "metadata/logs/20261201153837291-7a156f79/",
+      "node_version": "26.14.0",
+      "local_image_id": "sha256:5138f54a52ce41ab9309f9edf019f2b6833017ce303fc8cab421a5901b7589af",
+      "generated": "2026-12-01T15:40:10.176Z"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Command: publish-release
+
+--- stdout ---
+{
+  "generation": "node-v26.14.0-el10-x86_64-20261201153935902",
+  "repository": "/eliware/nodejs-repository",
+  "rpm_sha256": "ebf1e3993c631a5853965f0e80177b4ec48dd01a8e7b2e93847545ad1eaf741b",
+  "signing_key": "211A17FA065DC1658B59F535CD1848CDE8845C0B"
+}
+
+--- stderr ---
+
