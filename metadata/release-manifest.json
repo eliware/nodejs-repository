@@ -1,11 +1,11 @@
 {
   "metadata_version": "0.1.0",
   "schema": 1,
-  "generation_id": "node-v26.14.0-el10-x86_64-20261201154010176",
-  "generated": "2026-12-01T15:40:10.176Z",
+  "generation_id": "node-v26.14.0-el10-x86_64-20261208125540122",
+  "generated": "2026-12-08T12:55:40.122Z",
   "signed": true,
   "publication_ready": true,
-  "catalog_sha256": "8f2cc800d2f3f11fa99d339cdf23f09bce9ce954e09d29ba45d59043b287bbfc",
+  "catalog_sha256": "1bc07739b47980d1e5484d66302cee1359974b4df5b2165d2e4ec7876fa58731",
   "repository_metadata_sha256": "29e0930c330beef824d99341f0513b8585e704f3c4e0d0ba84aa6ef7d47c0ed5",
   "files": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "path": "generation.json",
-      "sha256": "ced8915d68bc6e099d1cbb0d143549c2c725fe92189690b16b1b90d37c6f8302",
+      "sha256": "9bc0ee8d89225f20c99cf148a3149de60b8181d497d4a005294a500d8439f001",
       "size": 155
     },
     {
@@ -55,12 +55,12 @@
     },
     {
       "path": "metadata/active-generation.json",
-      "sha256": "ced8915d68bc6e099d1cbb0d143549c2c725fe92189690b16b1b90d37c6f8302",
+      "sha256": "9bc0ee8d89225f20c99cf148a3149de60b8181d497d4a005294a500d8439f001",
       "size": 155
     },
     {
       "path": "metadata/catalog.json",
-      "sha256": "8f2cc800d2f3f11fa99d339cdf23f09bce9ce954e09d29ba45d59043b287bbfc",
+      "sha256": "1bc07739b47980d1e5484d66302cee1359974b4df5b2165d2e4ec7876fa58731",
       "size": 6429
     },
     {
@@ -94,33 +94,38 @@
       "size": 590
     },
     {
+      "path": "metadata/logs/20261208125511537-a8cabe26/001-build-image.log",
+      "sha256": "96b074e134281b72f13ebcb42cf0e924ec5c99acf238056135815d8824db38a5",
+      "size": 6968
+    },
+    {
       "path": "metadata/provenance/images/nodejs26-26.14.0.json",
-      "sha256": "07035f4b9ab1de3f07ea8857b893c0ce4853b33ac6a6c677b13c9b979c418e1a",
+      "sha256": "17291c4f4f9a2642e32cba2bc0c5dcf2cff216dea84604c517b26f39ae7ec970",
       "size": 1221
     },
     {
       "path": "metadata/provenance/images/nodejs26-26.14.0.json.asc",
-      "sha256": "65349fc36ceff25a5aa8d2778553cebf65d7abe1ca8799dc2381cab7ddbeb4e1",
+      "sha256": "15735008615504e89edd2a0d1fc7b8799ac65ccc419568d8317a2a1cd09c2ca9",
       "size": 228
     },
     {
       "path": "metadata/provenance/package.json",
-      "sha256": "d52152e16bb75111b8d3b34c2623f73ec93f23e041126ea08bf8f2a2c96cdffa",
+      "sha256": "120ffff1e384604c651064063fd21dee27204bbc4899a2c3bfaa2636d3c25009",
       "size": 1351
     },
     {
       "path": "metadata/provenance/package.json.asc",
-      "sha256": "2017eed3c6a2bb0112c759e8f9ae239f460810bca4c2ef85c97e40798b4ca0b0",
+      "sha256": "fefc35c22c16374833672763febea2708d9a0988daaff0dd76741ddc476e1cce",
       "size": 228
     },
     {
       "path": "metadata/releases/nodejs26.json",
-      "sha256": "9e45c42458558eb48eb38efb1e650a02ec8aaf0e865185d2b16d5f14bff3ba3b",
+      "sha256": "88d677d10fea3a42b0eb023213946462789b09eb13b5dc0b15f4d7949da66f96",
       "size": 2279
     },
     {
       "path": "metadata/validation/image.json",
-      "sha256": "47dc643909b9356798096c131ce200245b0bee7ada1996284b08a2595b162543",
+      "sha256": "ed41061520677a47c577cb1771d44d2ebee0200ff22c3651466f0de87c097ce0",
       "size": 560
     },
     {

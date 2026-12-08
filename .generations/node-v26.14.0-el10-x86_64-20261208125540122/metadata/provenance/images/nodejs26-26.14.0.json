@@ -1,0 +1,25 @@
+{
+  "metadata_version": "0.1.0",
+  "schema": 1,
+  "generation_id": "node-v26.14.0-el10-x86_64-20261208125540122",
+  "node_version": "26.14.0",
+  "image": {
+    "repository": "ghcr.io/eliware/centos10-node26",
+    "tag": "26.14.0",
+    "digest": "sha256:f58d70248701f51d536c41d85a311f614afd41e18aeab46c747f02bfe2020533",
+    "base_image": "quay.io/centos/centos:stream10",
+    "base_image_digest": "quay.io/centos/centos@sha256:fa5985a9820c44fa81a329a8c0d5fbe2dcc38b82ae9baeb38e7eeaaee68b14fe",
+    "rpm_sha256": "ebf1e3993c631a5853965f0e80177b4ec48dd01a8e7b2e93847545ad1eaf741b",
+    "validation": "passed",
+    "provenance_path": "metadata/provenance/images/nodejs26-26.14.0.json",
+    "logs_path": "metadata/logs/20261208125511537-a8cabe26/"
+  },
+  "local_image_id": "sha256:f58d70248701f51d536c41d85a311f614afd41e18aeab46c747f02bfe2020533",
+  "source_sha256": "9d71dc178e15eb59247e7acfc863b1ad501d0c8feffbec81ff775d43cfb0e8f1",
+  "build": {
+    "base_image": "quay.io/centos/centos:stream10",
+    "base_image_digest": "quay.io/centos/centos@sha256:fa5985a9820c44fa81a329a8c0d5fbe2dcc38b82ae9baeb38e7eeaaee68b14fe"
+  },
+  "validation_path": "metadata/validation/image.json",
+  "generated": "2026-12-08T12:55:40.122Z"
+}

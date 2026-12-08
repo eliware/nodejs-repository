@@ -1,0 +1,34 @@
+{
+  "metadata_version": "0.1.0",
+  "schema": 1,
+  "generation_id": "node-v26.14.0-el10-x86_64-20261208125540122",
+  "node_version": "26.14.0",
+  "source": {
+    "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.xz",
+    "file": "node-v26.14.0-linux-x64.tar.xz",
+    "sha256": "9d71dc178e15eb59247e7acfc863b1ad501d0c8feffbec81ff775d43cfb0e8f1",
+    "signature_url": "https://nodejs.org/dist/v26.14.0/SHASUMS256.txt.sig",
+    "signing_key_fingerprint": "5BE8A3F6C8A5C01D106C0AD820B1A390B168D356",
+    "verified_at": "2026-12-01T15:38:39.631Z"
+  },
+  "npm": {
+    "version": "12.2.3",
+    "file": "npm-12.2.3.tgz",
+    "url": "https://registry.npmjs.org/npm/-/npm-12.2.3.tgz",
+    "integrity": "sha512-ovmNRRe76Jvcp1E6iOePQ6H9Zr4XMOrqgfaeGNhtRvP3XSl2Lo/a9C1N5/jRlLLrsqCem/omgGdZHpZ5a6yn1Q=="
+  },
+  "package": {
+    "name": "eliware-node26",
+    "epoch": null,
+    "version": "26.14.0",
+    "release": "1.npm12.2.3.el10",
+    "architecture": "x86_64",
+    "npm_version": "12.2.3",
+    "path": "el10/x86_64/stable/eliware-node26-26.14.0-1.npm12.2.3.el10.x86_64.rpm",
+    "sha256": "ebf1e3993c631a5853965f0e80177b4ec48dd01a8e7b2e93847545ad1eaf741b",
+    "size": 39835710
+  },
+  "validation_path": "metadata/validation/package.json",
+  "logs_path": "metadata/logs/20261201153837291-7a156f79/",
+  "generated": "2026-12-01T15:39:35.902Z"
+}
