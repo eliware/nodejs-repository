@@ -1,0 +1,112 @@
+{
+  "metadata_version": "0.1.0",
+  "schema": 1,
+  "generation_id": "node-v26.15.0-el10-x86_64-20261209125605636",
+  "generated": "2026-12-09T12:56:05.636Z",
+  "signed": true,
+  "publication_ready": true,
+  "catalog_sha256": "31b533905825df8a9700484b2bdef5e66dc1dbc996c21dcfa4aee81828cb1b81",
+  "repository_metadata_sha256": "7d24cd3ac9dd163249a44995be58b84ae0068735a166704f15c400ee06e613ae",
+  "files": [
+    {
+      "path": "el10/x86_64/stable/eliware-node26-26.15.0-1.npm12.2.3.el10.x86_64.rpm",
+      "sha256": "d24265389f1975f57a20b741d7e6baaa7400864af95e7c60ac9e2dbc5fc11ceb",
+      "size": 39898784
+    },
+    {
+      "path": "el10/x86_64/stable/repodata/264f9c103ad8723b558ab142b2a8aad63c46ceacef9ad824d793cca0722dde67-filelists.xml.zst",
+      "sha256": "264f9c103ad8723b558ab142b2a8aad63c46ceacef9ad824d793cca0722dde67",
+      "size": 28636
+    },
+    {
+      "path": "el10/x86_64/stable/repodata/5d9203475468ba7435cf06fb4675c8321478bb9961c27a01b5b8762310754f7b-primary.xml.zst",
+      "sha256": "5d9203475468ba7435cf06fb4675c8321478bb9961c27a01b5b8762310754f7b",
+      "size": 1602
+    },
+    {
+      "path": "el10/x86_64/stable/repodata/6217c2b93c597b0be83429b23f23fb9e329174c798ac79852e8a75520a169061-other.xml.zst",
+      "sha256": "6217c2b93c597b0be83429b23f23fb9e329174c798ac79852e8a75520a169061",
+      "size": 350
+    },
+    {
+      "path": "el10/x86_64/stable/repodata/repomd.xml",
+      "sha256": "7d24cd3ac9dd163249a44995be58b84ae0068735a166704f15c400ee06e613ae",
+      "size": 1556
+    },
+    {
+      "path": "el10/x86_64/stable/repodata/repomd.xml.asc",
+      "sha256": "b74386c093510bddbc077add933d21b21623c1a146371baf33a60b22f79649fb",
+      "size": 228
+    },
+    {
+      "path": "el10/x86_64/stable/SHA256SUMS",
+      "sha256": "2a3faa40bba7720371eeb93667eb5881c9ba23d80d2011e933c284cd441a1098",
+      "size": 117
+    },
+    {
+      "path": "generation.json",
+      "sha256": "1ce1146f5e3b6bf087fef1777ceeda0965d7b08e51c1933f465953ab5c02f701",
+      "size": 155
+    },
+    {
+      "path": "keys/RPM-GPG-KEY-ELIWARE-NODEJS",
+      "sha256": "760ea1153f819767f1dbcc80f81bfa8053d4c7811e7e6c69fc15ec33825ead44",
+      "size": 843
+    },
+    {
+      "path": "metadata/active-generation.json",
+      "sha256": "1ce1146f5e3b6bf087fef1777ceeda0965d7b08e51c1933f465953ab5c02f701",
+      "size": 155
+    },
+    {
+      "path": "metadata/catalog.json",
+      "sha256": "31b533905825df8a9700484b2bdef5e66dc1dbc996c21dcfa4aee81828cb1b81",
+      "size": 4307
+    },
+    {
+      "path": "metadata/logs/20261209125503870-3fcfb132/001-prepare-release.log",
+      "sha256": "8f65ef9c1bc4196f54114065b5abbdb8dd754be1c3152597f8835728463036a1",
+      "size": 1072
+    },
+    {
+      "path": "metadata/logs/20261209125503870-3fcfb132/002-build-rpm.log",
+      "sha256": "862d1da8d945654d9ad7ebb6ec2a03d861a15841fcdeff4b773f35802bad9956",
+      "size": 14977
+    },
+    {
+      "path": "metadata/logs/20261209125503870-3fcfb132/003-generate-repository.log",
+      "sha256": "318a0195ab4bf4e911e83dabf487b3c8cc7881dfb04797ec77f6131f41c40a2c",
+      "size": 615
+    },
+    {
+      "path": "metadata/logs/20261209125503870-3fcfb132/repository-tools.log",
+      "sha256": "b2df4419856e1db5f9fb8be6068693852f45276815621ab2e08563f950e48ba1",
+      "size": 590
+    },
+    {
+      "path": "metadata/provenance/package.json",
+      "sha256": "2ffe3db3a7852a5427d9b99fd69b35a954fedee1e313a68c695d5e94f51e402b",
+      "size": 1351
+    },
+    {
+      "path": "metadata/provenance/package.json.asc",
+      "sha256": "e7b53e86dda9144a943f1461cd7e10889c590c573cbfb0a0bc307e05d8c960bd",
+      "size": 228
+    },
+    {
+      "path": "metadata/releases/nodejs26.json",
+      "sha256": "06cac012930a66df36b8558344d14426b51911d69f5c48881d19ffa9dfb83b1a",
+      "size": 1673
+    },
+    {
+      "path": "metadata/validation/package.json",
+      "sha256": "dba6e1aa6ec6cdfdcbac9f6e1de6fe4781d1a7ba6874ef4235879ca6ce1a52ac",
+      "size": 348
+    },
+    {
+      "path": "nodejs26.repo",
+      "sha256": "4a98ab7be9f44d9f69c520f02ccd08cf56eb5854a4515fc1b77f640a146dc945",
+      "size": 214
+    }
+  ]
+}

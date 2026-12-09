@@ -1,0 +1,35 @@
+Command: prepare-release
+
+--- stdout ---
+{
+  "metadata_version": "0.1.0",
+  "schema": 1,
+  "release_id": "node-v26.15.0-el10-x86_64",
+  "channel": "stable",
+  "node_version": "26.15.0",
+  "target": {
+    "distribution": "centos-stream",
+    "version": "10",
+    "repository": "epel",
+    "architecture": "x86_64",
+    "format": "rpm"
+  },
+  "source": {
+    "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.xz",
+    "file": "node-v26.15.0-linux-x64.tar.xz",
+    "sha256": "8cca2e7a67e8e7d21ba7929638b18c5ad1c77a3229c1105b687dd1522b7c3fc6",
+    "signature_url": "https://nodejs.org/dist/v26.15.0/SHASUMS256.txt.sig",
+    "signing_key_fingerprint": "5BE8A3F6C8A5C01D106C0AD820B1A390B168D356",
+    "verified_at": "2026-12-09T12:55:06.199Z"
+  },
+  "npm": {
+    "version": "12.2.3",
+    "file": "npm-12.2.3.tgz",
+    "url": "https://registry.npmjs.org/npm/-/npm-12.2.3.tgz",
+    "integrity": "sha512-ovmNRRe76Jvcp1E6iOePQ6H9Zr4XMOrqgfaeGNhtRvP3XSl2Lo/a9C1N5/jRlLLrsqCem/omgGdZHpZ5a6yn1Q=="
+  },
+  "prepared_at": "2026-12-09T12:55:06.199Z"
+}
+
+--- stderr ---
+

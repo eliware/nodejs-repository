@@ -1,0 +1,47 @@
+{
+  "metadata_version": "0.1.0",
+  "schema": 1,
+  "release_id": "node-v26.15.0-el10-x86_64",
+  "channel": "stable",
+  "node_version": "26.15.0",
+  "target": {
+    "distribution": "centos-stream",
+    "version": "10",
+    "repository": "epel",
+    "architecture": "x86_64",
+    "format": "rpm"
+  },
+  "source": {
+    "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.xz",
+    "file": "node-v26.15.0-linux-x64.tar.xz",
+    "sha256": "8cca2e7a67e8e7d21ba7929638b18c5ad1c77a3229c1105b687dd1522b7c3fc6",
+    "signature_url": "https://nodejs.org/dist/v26.15.0/SHASUMS256.txt.sig",
+    "signing_key_fingerprint": "5BE8A3F6C8A5C01D106C0AD820B1A390B168D356",
+    "verified_at": "2026-12-09T12:55:06.199Z"
+  },
+  "npm": {
+    "version": "12.2.3",
+    "file": "npm-12.2.3.tgz",
+    "url": "https://registry.npmjs.org/npm/-/npm-12.2.3.tgz",
+    "integrity": "sha512-ovmNRRe76Jvcp1E6iOePQ6H9Zr4XMOrqgfaeGNhtRvP3XSl2Lo/a9C1N5/jRlLLrsqCem/omgGdZHpZ5a6yn1Q=="
+  },
+  "package": {
+    "name": "eliware-node26",
+    "epoch": null,
+    "version": "26.15.0",
+    "release": "1.npm12.2.3.el10",
+    "architecture": "x86_64",
+    "npm_version": "12.2.3",
+    "path": "el10/x86_64/stable/eliware-node26-26.15.0-1.npm12.2.3.el10.x86_64.rpm",
+    "sha256": "d24265389f1975f57a20b741d7e6baaa7400864af95e7c60ac9e2dbc5fc11ceb",
+    "size": 39898784
+  },
+  "validation": {
+    "status": "passed",
+    "record_path": "metadata/validation/package.json"
+  },
+  "provenance_path": "metadata/provenance/package.json",
+  "logs_path": "metadata/logs/20261209125503870-3fcfb132/",
+  "generation_id": "node-v26.15.0-el10-x86_64-20261209125605636",
+  "generated": "2026-12-09T12:56:05.636Z"
+}

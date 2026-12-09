@@ -1,0 +1,147 @@
+Command: build-image
+
+--- stdout ---
+stream10: Pulling from centos/centos
+Digest: sha256:fa5985a9820c44fa81a329a8c0d5fbe2dcc38b82ae9baeb38e7eeaaee68b14fe
+Status: Image is up to date for quay.io/centos/centos:stream10
+quay.io/centos/centos:stream10
+The push refers to repository [ghcr.io/eliware/centos10-node26]
+a9584156708b: Waiting
+5627d58b73c1: Waiting
+44136fa355b3: Waiting
+529aa02f2663: Waiting
+a9584156708b: Waiting
+5627d58b73c1: Waiting
+44136fa355b3: Waiting
+529aa02f2663: Waiting
+a9584156708b: Waiting
+5627d58b73c1: Waiting
+44136fa355b3: Waiting
+529aa02f2663: Waiting
+4f4fb700ef54: Waiting
+a9584156708b: Waiting
+5627d58b73c1: Waiting
+44136fa355b3: Already exists
+529aa02f2663: Waiting
+5627d58b73c1: Waiting
+529aa02f2663: Waiting
+4f4fb700ef54: Layer already exists
+a9584156708b: Waiting
+a9584156708b: Waiting
+529aa02f2663: Waiting
+529aa02f2663: Waiting
+529aa02f2663: Waiting
+529aa02f2663: Waiting
+529aa02f2663: Layer already exists
+5627d58b73c1: Pushed
+a9584156708b: Pushed
+26.15.0: digest: sha256:a289c79b54bc3e62e2ac3ec8eb719313fe9bc28955fa384552699be8763c57de size: 855
+{
+  "repository": "ghcr.io/eliware/centos10-node26",
+  "tag": "26.15.0",
+  "digest": "sha256:a289c79b54bc3e62e2ac3ec8eb719313fe9bc28955fa384552699be8763c57de",
+  "published": true,
+  "local_image_id": "sha256:a289c79b54bc3e62e2ac3ec8eb719313fe9bc28955fa384552699be8763c57de",
+  "base_image": "quay.io/centos/centos:stream10",
+  "base_image_digest": "quay.io/centos/centos@sha256:fa5985a9820c44fa81a329a8c0d5fbe2dcc38b82ae9baeb38e7eeaaee68b14fe",
+  "source_release": "26.15.0",
+  "source_sha256": "8cca2e7a67e8e7d21ba7929638b18c5ad1c77a3229c1105b687dd1522b7c3fc6",
+  "rpm_sha256": "d24265389f1975f57a20b741d7e6baaa7400864af95e7c60ac9e2dbc5fc11ceb",
+  "repository_generation": "node-v26.15.0-el10-x86_64-20261209125605636",
+  "validation": "passed",
+  "built_at": "2026-12-09T12:56:35.850Z"
+}
+
+--- stderr ---
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from centos10-node26.Dockerfile
+#1 transferring dockerfile: 1.27kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for quay.io/centos/centos:stream10
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM quay.io/centos/centos:stream10@sha256:fa5985a9820c44fa81a329a8c0d5fbe2dcc38b82ae9baeb38e7eeaaee68b14fe
+#4 resolve quay.io/centos/centos:stream10@sha256:fa5985a9820c44fa81a329a8c0d5fbe2dcc38b82ae9baeb38e7eeaaee68b14fe 0.0s done
+#4 CACHED
+
+#5 [2/3] RUN test -n "https://nodejs.eliware.org"     && printf '[nodejs26]\nname=Eliware Node.js 26\nbaseurl=%s/el10/x86_64/stable/\nenabled=1\ngpgcheck=1\nrepo_gpgcheck=1\ngpgkey=%s/keys/RPM-GPG-KEY-ELIWARE-NODEJS\n' "https://nodejs.eliware.org" "https://nodejs.eliware.org" > /etc/yum.repos.d/nodejs26.repo     && dnf install -y eliware-node26     && dnf clean all     && useradd --uid 10001 --create-home node
+#5 1.620 CentOS Stream 10 - BaseOS                       2.9 MB/s | 2.6 MB     00:00    
+#5 3.381 CentOS Stream 10 - AppStream                    2.2 MB/s | 2.5 MB     00:01    
+#5 4.202 CentOS Stream 10 - Extras packages               55 kB/s |  11 kB     00:00    
+#5 4.309 Eliware Node.js 26                              4.5 kB/s | 228  B     00:00    
+#5 4.325 Eliware Node.js 26                               53 kB/s | 843  B     00:00    
+#5 4.329 Importing GPG key 0xE8845C0B:
+#5 4.329  Userid     : "Eliware Node.js Release <nodejs-release@eliware.org>"
+#5 4.329  Fingerprint: 211A 17FA 065D C165 8B59 F535 CD18 48CD E884 5C0B
+#5 4.329  From       : https://nodejs.eliware.org/keys/RPM-GPG-KEY-ELIWARE-NODEJS
+#5 4.379 Eliware Node.js 26                               32 kB/s | 1.6 kB     00:00    
+#5 4.921 Dependencies resolved.
+#5 4.922 ================================================================================
+#5 4.922  Package            Arch       Version                       Repository    Size
+#5 4.922 ================================================================================
+#5 4.922 Installing:
+#5 4.922  eliware-node26     x86_64     26.15.0-1.npm12.2.3.el10      nodejs26      38 M
+#5 4.922 Installing dependencies:
+#5 4.922  libatomic          x86_64     14.4.1-5.el10                 baseos        40 k
+#5 4.922 
+#5 4.922 Transaction Summary
+#5 4.922 ================================================================================
+#5 4.922 Install  2 Packages
+#5 4.922 
+#5 4.922 Total download size: 38 M
+#5 4.922 Installed size: 217 M
+#5 4.922 Downloading Packages:
+#5 5.075 (1/2): libatomic-14.4.1-5.el10.x86_64.rpm       891 kB/s |  40 kB     00:00    
+#5 5.668 (2/2): eliware-node26-26.15.0-1.npm12.2.3.el10.  60 MB/s |  38 MB     00:00    
+#5 5.669 --------------------------------------------------------------------------------
+#5 5.670 Total                                            51 MB/s |  38 MB     00:00     
+#5 5.678 CentOS Stream 10 - BaseOS                       1.6 MB/s | 1.6 kB     00:00    
+#5 5.679 Importing GPG key 0x8483C65D:
+#5 5.679  Userid     : "CentOS (CentOS Official Signing Key) <security@centos.org>"
+#5 5.679  Fingerprint: 99DB 70FA E1D7 CE22 7FB6 4882 05B5 55B3 8483 C65D
+#5 5.679  From       : /etc/pki/rpm-gpg/RPM-GPG-KEY-centosofficial-SHA256
+#5 5.685 Key imported successfully
+#5 5.910 Eliware Node.js 26                               71 kB/s | 843  B     00:00    
+#5 5.911 Importing GPG key 0xE8845C0B:
+#5 5.911  Userid     : "Eliware Node.js Release <nodejs-release@eliware.org>"
+#5 5.911  Fingerprint: 211A 17FA 065D C165 8B59 F535 CD18 48CD E884 5C0B
+#5 5.911  From       : https://nodejs.eliware.org/keys/RPM-GPG-KEY-ELIWARE-NODEJS
+#5 5.913 Key imported successfully
+#5 6.122 Running transaction check
+#5 6.147 Transaction check succeeded.
+#5 6.147 Running transaction test
+#5 6.589 Transaction test succeeded.
+#5 6.589 Running transaction
+#5 6.960   Preparing        :                                                        1/1 
+#5 7.007   Installing       : libatomic-14.4.1-5.el10.x86_64                         1/2 
+#5 8.409   Installing       : eliware-node26-26.15.0-1.npm12.2.3.el10.x86_64         2/2 
+#5 8.439   Running scriptlet: eliware-node26-26.15.0-1.npm12.2.3.el10.x86_64         2/2 
+#5 9.018 
+#5 9.018 Installed:
+#5 9.018   eliware-node26-26.15.0-1.npm12.2.3.el10.x86_64 libatomic-14.4.1-5.el10.x86_64
+#5 9.018 
+#5 9.018 Complete!
+#5 9.204 18 files removed
+#5 DONE 9.3s
+
+#6 [3/3] WORKDIR /home/node
+#6 DONE 0.1s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 6.5s done
+#7 exporting manifest sha256:43d3fa5d565747a924e75b28b7dbebd13849359a739c0daea04626cc27076e98 done
+#7 exporting config sha256:d1c95a4dce851ce8e2184ccfff68a4685791bc41c70b72499e95b2403ca71214 done
+#7 exporting attestation manifest sha256:3f4388ee22c11be33342f40f0d27dd88678edba996ded5a145a5e89c2a1d852a done
+#7 exporting manifest list sha256:a289c79b54bc3e62e2ac3ec8eb719313fe9bc28955fa384552699be8763c57de done
+#7 naming to ghcr.io/eliware/centos10-node26:26.15.0 done
+#7 unpacking to ghcr.io/eliware/centos10-node26:26.15.0
+#7 unpacking to ghcr.io/eliware/centos10-node26:26.15.0 1.7s done
+#7 DONE 8.3s
+
