@@ -1,0 +1,21 @@
+Command: generate-repository
+
+--- stdout ---
+{
+  "output": "/var/eliware/nodejs-packaging/artifacts/repositories/node-v26.15.0-el10-x86_64-20261209125605636",
+  "generation_id": "node-v26.15.0-el10-x86_64-20261209125605636",
+  "rpm": {
+    "name": "eliware-node26",
+    "epoch": null,
+    "version": "26.15.0",
+    "release": "1.npm12.2.3.el10",
+    "architecture": "x86_64",
+    "[REDACTED]": "12.2.3",
+    "path": "el10/x86_64/stable/eliware-node26-26.15.0-1.npm12.2.3.el10.x86_64.rpm",
+    "sha256": "6d8029444102bae09eeeae4da8ba391f6aa016e1cc02f9afd0902f32fc7707c2",
+    "size": 39898784
+  }
+}
+
+--- stderr ---
+
