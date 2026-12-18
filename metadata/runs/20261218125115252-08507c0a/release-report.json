@@ -1,0 +1,22 @@
+{
+  "metadata_version": "0.1.0",
+  "schema": 1,
+  "run_id": "20261218125115252-08507c0a",
+  "generated": "2026-12-18T12:53:13.075Z",
+  "status": "certified",
+  "reason": "nodejs-update",
+  "node_version": "26.15.1",
+  "npm_version": "12.2.3",
+  "base_image_digest": "quay.io/centos/centos@sha256:cd6f26541b81c79888f35ef10f0df31add383717774d84f3b73cec3d742f1a01",
+  "image_digest": "sha256:5b8e731c78d407dbe332d2db6a2adfbd51d442fbc31a5b86955c9dfae86641ce",
+  "image_id": "sha256:5b8e731c78d407dbe332d2db6a2adfbd51d442fbc31a5b86955c9dfae86641ce",
+  "rpm_sha256": "ceed9496ebf599858df7c4c99da648872a4bde3e87fe1d20a78cf5d3e2020359",
+  "card": {
+    "png": "https://nodejs.eliware.org/metadata/runs/20261218125115252-08507c0a/release-card.png",
+    "latest": "https://nodejs.eliware.org/metadata/latest-release-card.png",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png",
+    "sha256": "f4778513e26e6cf15e319a169ab0db47c3bf81f9679a90306071c26f315e0753"
+  }
+}

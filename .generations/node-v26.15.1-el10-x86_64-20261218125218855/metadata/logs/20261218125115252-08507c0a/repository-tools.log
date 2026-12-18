@@ -1,0 +1,19 @@
+Command: repository tools
+
+--- stdout ---
+$ rpmsign
+/var/eliware/nodejs-repository/.generations/.staging-node-v26.15.1-el10-x86_64-20261218125218855/el10/x86_64/stable/eliware-node26-26.15.1-1.npm12.2.3.el10.x86_64.rpm:
+warning: Could not set GPG_TTY to stdin: Inappropriate ioctl for device
+
+$ createrepo_c
+Directory walk started
+Directory walk done - 1 packages
+Temporary output repo path: /var/eliware/nodejs-repository/.generations/.staging-node-v26.15.1-el10-x86_64-20261218125218855/el10/x86_64/stable/.repodata/
+Pool started (with 5 workers)
+Pool finished
+
+$ gpg
+[REDACTED]
+
+--- stderr ---
+
